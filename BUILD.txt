@@ -1,0 +1,35 @@
+
+ Building javagalician
+ ---------------------
+
+ To build javagalician you will need Maven 2+. You can get it at:
+
+     http://maven.apache.org
+
+ Build and install the project executing, from the javagalician
+ project root folder:
+
+     mvn clean:clean install
+
+ And you will get a fresh target/javagalician-{version}.jar file.
+ You will also get it installed in your local repository at:
+
+     $M2_REPO/io/arxila/javagalician/{version}/javagalician-{version}.jar
+
+
+
+ Generating Javadoc for javagalician
+ -----------------------------------
+
+ If you wish to generate the javadoc for javagalician, execute this from the
+ javagalician root folder:
+
+     mvn javadoc:javadoc
+
+ This will generate the javadoc documentation in HTML format in:
+
+     target/site/apidocs
+
+
+
+
