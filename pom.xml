@@ -35,7 +35,7 @@
   <groupId>io.arxila.javagalician</groupId>
   <artifactId>javagalician</artifactId>
   <packaging>jar</packaging>
-  <version>1.2.1</version>
+  <version>1.2.2-SNAPSHOT</version>
   <name>javagalician</name>
   <description>An extension for the Java Virtual Machine that adds support for the Galician locales (gl, gl_ES)</description>
 
