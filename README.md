@@ -60,7 +60,7 @@ jar files (javagalician and javagalician-check) are and execute the
 checks:
 
 ```
-$ java -jar javagalician-check-{version}.jar
+java -cp javagalician-{version}.jar io.arxila.javagalician.check.Check
 ```
 
 This will tell you the current status of your VM regarding Galician localization and whether the
